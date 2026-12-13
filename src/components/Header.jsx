@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import meImage from "../../me.jpeg";
 import { activeSection, navigation } from "../lib/navigation.mjs";
+import { site } from "../lib/site.mjs";
 import ThemeToggle from "./ThemeToggle";
 import "./header.css";
 
@@ -184,7 +185,7 @@ export default function Header({ theme, toggle, switching }) {
           );
         })}
         <span className="nav-active-marker" aria-hidden="true" />
-        <a className="nav-mobile-contact" href="mailto:hello@nkemazebless.com">
+        <a className="nav-mobile-contact" href={`mailto:${site.email}`}>
           LET'S BUILD SOMETHING <ArrowUpRight size={15} />
         </a>
       </nav>

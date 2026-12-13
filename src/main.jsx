@@ -4,9 +4,7 @@ import {
   ArrowDownRight, ArrowRight, ArrowUpRight, Menu, X,
   Mail, MoveUpRight, Code2, Layers3, Smartphone, Sparkles, Mouse
 } from "lucide-react";
-import meImage from "../me.jpeg";
-import heroImage1 from "../image1.jpeg";
-import heroImage2 from "../image2.png";
+import { site } from "./lib/site.mjs";
 import "./styles.css";
 import Hero from "./components/Hero";
 import ProjectBook from "./components/ProjectBook";
@@ -459,7 +457,7 @@ function App() {
         <section className="contact-section" id="contact">
           <div className="contact-orbit orbit-one" /><div className="contact-orbit orbit-two" />
           <div className="section-shell contact-inner">
-            <Reveal><span className="section-kicker">05 / YOUR TURN</span><h2>Have an idea<br />worth <em>building?</em></h2><p>Have a project, an interesting problem, or an opportunity to collaborate? Let's talk.</p><a className="contact-cta" href="mailto:hello@nkemazebless.com">Start a conversation <ArrowUpRight size={18} /></a></Reveal>
+            <Reveal><span className="section-kicker">05 / YOUR TURN</span><h2>Have an idea<br />worth <em>building?</em></h2><p>Have a project, an interesting problem, or an opportunity to collaborate? Let's talk.</p><a className="contact-cta" href={`mailto:${site.email}`}>Start a conversation <ArrowUpRight size={18} /></a></Reveal>
             <div className="contact-side"><span>OPEN TO GOOD IDEAS<br />AND MEANINGFUL WORK.</span><div className="contact-star">✳</div><small>YAOUNDÉ / CAMEROON<br />WORKING EVERYWHERE</small></div>
           </div>
         </section>
@@ -467,7 +465,11 @@ function App() {
       <footer className="site-footer">
         <a href="#top" className="footer-logo">NB<span>.</span></a>
         <div className="footer-note">DESIGNED WITH INTENTION.<br />BUILT WITH CODE.</div>
-        <div className="footer-socials"><a href="https://github.com/Nkemaze" target="_blank" rel="noreferrer"><Github size={16} /> GitHub</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn</a><a href="mailto:hello@nkemazebless.com"><Mail size={16} /> Email</a></div>
+        <div className="footer-socials">
+          <a href={site.github} target="_blank" rel="me noreferrer"><Github size={16} /> GitHub</a>
+          {site.linkedin ? <a href={site.linkedin} target="_blank" rel="me noreferrer"><Linkedin size={16} /> LinkedIn</a> : null}
+          <a href={`mailto:${site.email}`}><Mail size={16} /> Email</a>
+        </div>
         <div className="footer-copy">© {year} BLESS. ALL RIGHTS RESERVED.</div>
       </footer>
     </>

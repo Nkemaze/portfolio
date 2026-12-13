@@ -14,41 +14,92 @@
         document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#10131b' : '#f5f3ed';
       })();
     </script>
-    <meta name="description" content="Official portfolio of Nkemaze Junior Bless (Bless), a software developer and designer from Cameroon. Explore selected projects, technical skills, and ways to work together." />
+    <meta name="description" content="Portfolio of Nkemaze Junior Bless (Bless), a software developer and designer from Cameroon. Web, mobile and backend projects." />
     <meta name="author" content="Nkemaze Junior Bless" />
-    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <link rel="canonical" href="https://nkemazebless.online/" />
+    <link rel="me" href="https://github.com/Nkemaze" />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:site_name" content="Nkemaze Junior Bless — Portfolio" />
     <meta property="og:title" content="Nkemaze Junior Bless (Bless) | Web Developer & Designer" />
-    <meta property="og:description" content="Explore the portfolio, projects, and professional work of Nkemaze Junior Bless, a software developer and designer from Cameroon." />
+    <meta property="og:description" content="Portfolio of Nkemaze Junior Bless (Bless), a software developer and designer from Cameroon. Web, mobile and backend projects." />
     <meta property="og:url" content="https://nkemazebless.online/" />
     <meta property="og:image" content="https://nkemazebless.online/og-image.jpg" />
-    <meta property="og:image:alt" content="Nkemaze Junior Bless — software developer and designer" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Nkemaze Junior Bless — software developer and designer, with portrait and portfolio URL" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Nkemaze Junior Bless (Bless) | Web Developer & Designer" />
-    <meta name="twitter:description" content="Explore the portfolio and projects of Nkemaze Junior Bless." />
+    <meta name="twitter:description" content="Portfolio of Nkemaze Junior Bless (Bless), a software developer and designer from Cameroon." />
     <meta name="twitter:image" content="https://nkemazebless.online/og-image.jpg" />
+    <meta name="twitter:image:alt" content="Nkemaze Junior Bless — software developer and designer" />
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Nkemaze Junior Bless Tendongafack",
-      "alternateName": ["Nkemaze Junior Bless", "Bless"],
-      "url": "https://nkemazebless.online/",
-      "image": "https://nkemazebless.online/og-image.jpg",
-      "jobTitle": "Software Developer and Designer",
-      "description": "Software developer building practical digital solutions and thoughtful web and mobile experiences.",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "CM"
-      },
-      "sameAs": [
-        "https://github.com/Nkemaze"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://nkemazebless.online/#website",
+          "url": "https://nkemazebless.online/",
+          "name": "Nkemaze Junior Bless — Portfolio",
+          "inLanguage": "en",
+          "publisher": { "@id": "https://nkemazebless.online/#person" }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://nkemazebless.online/#profilepage",
+          "url": "https://nkemazebless.online/",
+          "name": "Nkemaze Junior Bless — Portfolio",
+          "inLanguage": "en",
+          "isPartOf": { "@id": "https://nkemazebless.online/#website" },
+          "mainEntity": { "@id": "https://nkemazebless.online/#person" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://nkemazebless.online/#person",
+          "name": "Nkemaze Junior Bless",
+          "alternateName": ["Nkemaze Junior Bless Tendongafack", "Nkemaze Bless", "Bless"],
+          "url": "https://nkemazebless.online/",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://nkemazebless.online/og-image.jpg",
+            "width": 1200,
+            "height": 630
+          },
+          "jobTitle": "Software Developer and Designer",
+          "hasOccupation": { "@type": "Occupation", "name": "Software Developer" },
+          "description": "Software developer building practical digital solutions and thoughtful web and mobile experiences.",
+          "email": "mailto:hello@nkemazebless.online",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Yaoundé",
+            "addressCountry": "CM"
+          },
+          "knowsAbout": [
+            "Web development",
+            "React",
+            "JavaScript",
+            "Node.js",
+            "Flutter",
+            "Laravel",
+            "PHP",
+            "MongoDB",
+            "PostgreSQL",
+            "User interface design"
+          ],
+          "sameAs": [
+            "https://github.com/Nkemaze"
+          ]
+        }
       ]
     }
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <title>Nkemaze Junior Bless (Bless) | Web Developer &amp; Designer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -59,7 +110,8 @@
     <noscript>
       <main>
         <h1>Nkemaze Junior Bless (Bless) — Web Developer &amp; Designer</h1>
-        <p>Official portfolio of Nkemaze Junior Bless Tendongafack, a software developer from Cameroon. Explore selected projects, technical skills, and professional work.</p>
+        <p>Official portfolio of Nkemaze Junior Bless Tendongafack, a software developer and designer based in Yaoundé, Cameroon. Explore selected projects in web, mobile and backend development, technical skills, and ways to work together.</p>
+        <p><a href="https://github.com/Nkemaze">GitHub</a> · <a href="mailto:hello@nkemazebless.online">hello@nkemazebless.online</a></p>
       </main>
     </noscript>
     <script type="module" src="/src/main.jsx"></script>

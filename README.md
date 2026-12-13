@@ -23,6 +23,8 @@ The portfolio also includes experiments in analytics, design systems, mobile app
 
 This site is built with React and Vite. It includes an interactive project journal, an interactive technology section, responsive navigation, and light mode by default. The visual transitions respect reduced-motion preferences. No backend or environment variables are required.
 
+Identity, contact and social URLs live in `src/lib/site.mjs`. See `SEO-CHECKLIST.md` for the remaining manual search-visibility steps.
+
 ## Run locally
 
 Requires Node.js 22.12 or later and npm.

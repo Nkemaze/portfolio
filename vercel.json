@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.nkemazebless.online"
+        }
+      ],
+      "destination": "https://nkemazebless.online/:path*",
+      "permanent": true
+    }
+  ]
+}

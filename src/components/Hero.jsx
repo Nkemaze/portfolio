@@ -1,8 +1,8 @@
 // @refresh reset
 import React, { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Mouse } from "lucide-react";
-import heroImage1 from "../../image1.jpeg";
-import heroImage2 from "../../image2.png";
+import heroImage1 from "../../image1.webp";
+import heroImage2 from "../../image2.webp";
 import "./hero-motion.css";
 
 function clamp(value, min, max) {
@@ -209,7 +209,7 @@ export default function Hero({ showWorkCta = true, workHref = "#work" }) {
     <section id="intro" ref={heroRef} className={`page-shell ${heroClassName}`}>
       <div className="hero-copy">
         <div className="hero-intro hero-reveal hero-reveal-1">
-          HI, I'M BLESS
+          HI, I'M NKEMAZE BLESS
         </div>
         <h1
           className="hero-reveal hero-reveal-2"
@@ -225,10 +225,10 @@ export default function Hero({ showWorkCta = true, workHref = "#work" }) {
           </span>
         </h1>
         <p className="hero-subtext hero-reveal hero-reveal-3">
-          Full-stack developer building web and mobile products, from first
-          sketch to shipped experience. I care about thoughtful interfaces,
-          reliable systems, and software that solves real problems for real
-          people.
+          I'm Nkemaze Junior Bless, a full-stack developer building web and
+          mobile products, from first sketch to shipped experience. I care
+          about thoughtful interfaces, reliable systems, and software that
+          solves real problems for real people.
         </p>
         {showWorkCta ? (
           <div className="hero-actions hero-reveal hero-reveal-4">
@@ -286,13 +286,28 @@ export default function Hero({ showWorkCta = true, workHref = "#work" }) {
 
               <div className="hero-panel-float code-float">
                 <div className="window code-window">
-                  <img src={heroImage2} alt="Code editor screenshot" />
+                  <img
+                    src={heroImage2}
+                    alt="Code editor screenshot"
+                    width="667"
+                    height="528"
+                    loading="eager"
+                    decoding="async"
+                  />
                 </div>
               </div>
 
               <div className="hero-panel-float dash-float">
                 <div className="window dash-window">
-                  <img src={heroImage1} alt="PharmaFinder dashboard preview" />
+                  <img
+                    src={heroImage1}
+                    alt="PharmaFinder dashboard preview"
+                    width="1385"
+                    height="752"
+                    loading="eager"
+                    fetchPriority="high"
+                    decoding="async"
+                  />
                 </div>
               </div>
               <div className="hero-stage-label">FROM CODE / TO PRODUCT</div>

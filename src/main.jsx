@@ -445,7 +445,7 @@ function App() {
           <div className="section-shell about-grid">
             <Reveal className="about-heading"><span className="section-kicker">03 / A LITTLE ABOUT ME</span><h2>Good software<br />starts with<br /><em>good questions.</em></h2><div className="about-mark">B<span>.</span></div></Reveal>
             <Reveal className="about-content">
-              <p className="about-lead">I'm Nkemaze Junio Bless, a software developer interested in building practical digital solutions to real-world problems.</p>
+              <p className="about-lead">I'm Nkemaze Junior Bless, a software developer interested in building practical digital solutions to real-world problems.</p>
               <p>I enjoy taking an idea from its earliest stages through planning, interface design, development, and refinement. My work spans web applications, mobile experiences, backend systems, and emerging technologies.</p>
               <p>I'm continually learning, experimenting, and looking for better ways to turn complex problems into useful products.</p>
               <a className="underlined-link" href="#contact">A little more about working together <ArrowUpRight size={16} /></a>

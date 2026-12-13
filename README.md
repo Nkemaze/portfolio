@@ -1,6 +1,6 @@
-# Nkemaze Junio Bless
+# Nkemaze Junior Bless
 
-Hi, I'm Nkemaze Junio Bless, a software developer based in Cameroon. I'm interested in building practical digital solutions to real-world problems and creating digital experiences that are useful, thoughtful, and easy to use.
+Hi, I'm Nkemaze Junior Bless, a software developer based in Cameroon. I'm interested in building practical digital solutions to real-world problems and creating digital experiences that are useful, thoughtful, and easy to use.
 
 I enjoy taking an idea from its earliest questions through planning, interface design, development, and refinement. My work and learning span web applications, mobile experiences, backend systems, and emerging technologies. I'm always experimenting and looking for better ways to turn complex problems into useful products.
 

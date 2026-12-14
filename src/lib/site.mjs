@@ -2,7 +2,7 @@
 // Keep in sync with the JSON-LD block in index.html when these change.
 export const site = {
   url: "https://nkemazebless.online",
-  email: "hello@nkemazebless.online",
+  email: "nkemazebless58@gmail.com",
   github: "https://github.com/Nkemaze",
   // Add your profile URL here once it exists, e.g.
   // "https://www.linkedin.com/in/nkemaze-bless".

@@ -250,7 +250,7 @@ export default function Hero({ showWorkCta = true, workHref = "#work" }) {
 
       <div
         className="hero-art hero-reveal hero-reveal-3"
-        aria-label="Portfolio showcase visual"
+        aria-hidden="true"
       >
         <div className="hero-showcase">
           <div className="showcase" aria-hidden="true">

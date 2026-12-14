@@ -184,7 +184,7 @@
   gap: 10px;
   font-size: 5.5px;
   letter-spacing: 0.1em;
-  color: #7b7f7a;
+  color: #5a5f55;
   text-transform: uppercase;
   position: relative;
   z-index: 2;
@@ -227,7 +227,7 @@
 }
 .journal-contents p {
   font-size: 9px;
-  color: var(--muted);
+  color: #5f6658;
   line-height: 1.8;
   max-width: 270px;
   margin-bottom: 22px;
@@ -259,7 +259,7 @@
 }
 .journal-contents-list small {
   font-size: 6px;
-  color: #8a8d85;
+  color: #5f6658;
   display: block;
   margin-top: 4px;
 }
@@ -271,7 +271,7 @@
   display: block;
   font-size: 6px;
   letter-spacing: 0.1em;
-  color: #85897e;
+  color: #5f6658;
   margin-top: 20px;
 }
 .journal-manifesto {
@@ -399,7 +399,7 @@
   justify-content: space-between;
   font-size: 6px;
   letter-spacing: 0.07em;
-  color: #84877c;
+  color: #5f6658;
 }
 .journal-preview-label > span:first-child {
   color: var(--ink);
@@ -471,7 +471,7 @@
   font:
     500 13px/1.5 "Space Grotesk",
     sans-serif;
-  color: #777e71;
+  color: #5f6658;
 }
 .journal-preview-footer > a {
   width: 33px;
@@ -491,7 +491,7 @@
 }
 .journal-finish p {
   font-size: 10px;
-  color: #757b6e;
+  color: #5f6658;
   line-height: 1.8;
   margin-bottom: 23px;
 }
@@ -508,7 +508,7 @@
   font-size: 85px;
 }
 .journal-endmark p {
-  color: #777d70;
+  color: #5f6658;
   font-size: 7px;
   letter-spacing: 0.13em;
   line-height: 1.8;
@@ -638,7 +638,7 @@
   right: 2%;
   font-size: 6px;
   letter-spacing: 0.13em;
-  color: #96988b;
+  color: #5f6658;
 }
 .journal-controls {
   flex-shrink: 0;
@@ -654,7 +654,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  color: #7d8474;
+  color: #5f6658;
   font-size: 7px;
   letter-spacing: 0.1em;
 }
@@ -695,7 +695,7 @@
 }
 .journal-page-navigation small {
   font-size: 8px;
-  color: #858c7b;
+  color: #5f6658;
 }
 .journal-contents-toggle {
   display: flex;
